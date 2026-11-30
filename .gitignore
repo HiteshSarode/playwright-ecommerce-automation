@@ -1,0 +1,25 @@
+# Browser session data — contains saved login cookies, never push
+sessions/
+
+# Downloaded report files
+downloads/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+.env.*
+
+# Downloaded report files that may land in root
+*.csv
+*.xlsx
+
+# PDF export of README — not needed on GitHub
+README.pdf
+
+# OS
+.DS_Store
+Thumbs.db
